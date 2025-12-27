@@ -1,0 +1,15 @@
+test.py
+test.ipynb
+test.txt
+.vscode
+__pycache__/
+.ipynb_checkpoints
+distilgpt2_smart_compose_finetuned/
+.env
+.cache/
+*.pyc
+logs/
+*.log
+.DS_Store
+venv/
+.venv/

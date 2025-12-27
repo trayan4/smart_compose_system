@@ -1,0 +1,9 @@
+python-dotenv
+numpy
+pandas
+datasets
+transformers
+torch
+openai
+nltk
+spacy
